@@ -1,0 +1,57 @@
+color-link default "#e6f1ff,#0a0e14"
+color-link comment "#3b4a6b"
+
+color-link identifier "#00f0ff"
+color-link identifier.class "#7df9ff"
+color-link identifier.var "#00f0ff"
+
+color-link constant "#f9f871"
+color-link constant.number "#ff7ef7"
+color-link constant.string "#36f9a4"
+color-link constant.bool "#ff7ef7"
+color-link constant.specialChar "#5cffbf"
+
+color-link symbol "#ff2cf1"
+color-link symbol.brackets "#7a88a1"
+color-link symbol.tag "#00f0ff"
+color-link symbol.tag.extended "#ff7ef7"
+
+color-link type "#00f0ff"
+color-link type.keyword "#ff2cf1"
+color-link type.extended "#7df9ff"
+
+color-link special "#ff2cf1"
+color-link statement "#ff2cf1"
+color-link preproc "#f9f871"
+
+color-link underlined "#00f0ff"
+color-link error "bold #ff3864"
+color-link todo "bold #f9f871"
+
+color-link diff-added "#36f9a4"
+color-link diff-modified "#f9f871"
+color-link diff-deleted "#ff3864"
+
+color-link gutter-error "#ff3864"
+color-link gutter-warning "#f9f871"
+
+color-link statusline "#0a0e14,#ff2cf1"
+color-link tabbar "#e6f1ff,#13182a"
+color-link indent-char "#3b4a6b"
+color-link line-number "#3b4a6b,#0a0e14"
+color-link current-line-number "#f9f871,#13182a"
+
+color-link cursor-line "#0e1422"
+color-link color-column "#13182a"
+
+color-link ignore "#3b4a6b"
+
+color-link selection ",#1f2740"
+
+color-link match-brace "bold #f9f871"
+color-link hlsearch ",#ff2cf1"
+color-link tab-error ",#ff3864"
+color-link trailingws ",#ff3864"
+
+color-link scrollbar "#ff2cf1"
+color-link divider "#ff2cf1"

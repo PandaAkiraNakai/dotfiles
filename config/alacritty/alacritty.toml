@@ -1,0 +1,223 @@
+[env]
+TERM = "xterm-256color"
+WINIT_X11_SCALE_FACTOR = "1"
+
+[general]
+live_config_reload = true
+working_directory = "None"
+
+[window]
+dynamic_padding = true
+decorations = "full"
+title = "//: NETRUNNER"
+opacity = 0.88
+blur = true
+decorations_theme_variant = "Dark"
+
+[window.padding]
+x = 10
+y = 8
+
+[window.dimensions]
+columns = 110
+lines = 32
+
+[window.class]
+instance = "Alacritty"
+general = "Alacritty"
+
+[scrolling]
+history = 10000
+multiplier = 3
+
+# Cyberpunk / Netrunner palette
+#   bg:  #0a0e14 (near-black with blue tint)
+#   fg:  #e6f1ff (cool white)
+#   acentos: cyan / magenta / amarillo / verde neon
+
+[colors]
+draw_bold_text_with_bright_colors = true
+
+[colors.primary]
+background = "#0a0e14"
+foreground = "#e6f1ff"
+dim_foreground = "#7a88a1"
+bright_foreground = "#ffffff"
+
+[colors.cursor]
+text   = "#0a0e14"
+cursor = "#ff2cf1"
+
+[colors.vi_mode_cursor]
+text   = "#0a0e14"
+cursor = "#00f0ff"
+
+[colors.selection]
+text       = "#0a0e14"
+background = "#ff2cf1"
+
+[colors.search.matches]
+foreground = "#0a0e14"
+background = "#f9f871"
+
+[colors.search.focused_match]
+foreground = "#0a0e14"
+background = "#00f0ff"
+
+[colors.footer_bar]
+foreground = "#e6f1ff"
+background = "#13182a"
+
+[colors.normal]
+black   = "#13182a"
+red     = "#ff3864"
+green   = "#36f9a4"
+yellow  = "#f9f871"
+blue    = "#3b8eea"
+magenta = "#ff2cf1"
+cyan    = "#00f0ff"
+white   = "#c5cee0"
+
+[colors.bright]
+black   = "#3b4a6b"
+red     = "#ff5277"
+green   = "#5cffbf"
+yellow  = "#ffff8f"
+blue    = "#6cb6ff"
+magenta = "#ff7ef7"
+cyan    = "#7df9ff"
+white   = "#ffffff"
+
+[colors.dim]
+black   = "#0a0e14"
+red     = "#a02343"
+green   = "#1f8a5d"
+yellow  = "#a89e4a"
+blue    = "#2a6bb0"
+magenta = "#a01c9a"
+cyan    = "#0090a0"
+white   = "#7a88a1"
+
+[font]
+size = 12
+
+[font.offset]
+x = 0
+y = 1
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style  = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font"
+style  = "Bold"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font"
+style  = "Italic"
+
+[font.bold_italic]
+family = "JetBrainsMono Nerd Font"
+style  = "Bold Italic"
+
+[selection]
+semantic_escape_chars = ",│`|:\"' ()[]{}<>\t"
+save_to_clipboard = true
+
+[cursor]
+vi_mode_style = "Block"
+unfocused_hollow = true
+thickness = 0.20
+blink_interval = 600
+
+[cursor.style]
+shape    = "Beam"
+blinking = "On"
+
+[mouse]
+hide_when_typing = true
+
+[[mouse.bindings]]
+mouse = "Middle"
+action = "PasteSelection"
+
+[keyboard]
+[[keyboard.bindings]]
+key = "Paste"
+action = "Paste"
+
+[[keyboard.bindings]]
+key = "Copy"
+action = "Copy"
+
+[[keyboard.bindings]]
+key = "L"
+mods = "Control"
+action = "ClearLogNotice"
+
+[[keyboard.bindings]]
+key = "L"
+mods = "Control"
+mode = "~Vi"
+chars = "\f"
+
+[[keyboard.bindings]]
+key = "PageUp"
+mods = "Shift"
+mode = "~Alt"
+action = "ScrollPageUp"
+
+[[keyboard.bindings]]
+key = "PageDown"
+mods = "Shift"
+mode = "~Alt"
+action = "ScrollPageDown"
+
+[[keyboard.bindings]]
+key = "Home"
+mods = "Shift"
+mode = "~Alt"
+action = "ScrollToTop"
+
+[[keyboard.bindings]]
+key = "End"
+mods = "Shift"
+mode = "~Alt"
+action = "ScrollToBottom"
+
+[[keyboard.bindings]]
+key = "V"
+mods = "Control|Shift"
+action = "Paste"
+
+[[keyboard.bindings]]
+key = "C"
+mods = "Control|Shift"
+action = "Copy"
+
+[[keyboard.bindings]]
+key = "F"
+mods = "Control|Shift"
+action = "SearchForward"
+
+[[keyboard.bindings]]
+key = "B"
+mods = "Control|Shift"
+action = "SearchBackward"
+
+[[keyboard.bindings]]
+key = "C"
+mods = "Control|Shift"
+mode = "Vi"
+action = "ClearSelection"
+
+[[keyboard.bindings]]
+key = "Key0"
+mods = "Control"
+action = "ResetFontSize"
+
+[[keyboard.bindings]]
+key = "Return"
+mods = "Shift"
+chars = "\u001B\r"

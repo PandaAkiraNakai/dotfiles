@@ -1,0 +1,65 @@
+    window-rule {
+        geometry-corner-radius 20 // Set every window radius to 20
+        clip-to-geometry true
+    }
+
+     // if you use steam you will probably like these
+    window-rule {
+        match app-id="steam"
+        exclude title=r#"^[Ss]team$"#
+        open-floating true
+    }
+
+    window-rule {
+       match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
+       default-floating-position x=10 y=10 relative-to="bottom-right"
+       open-focused false
+    }
+
+    // gamescope: forzar fullscreen + foco, por si la negociación con Proton falla
+    window-rule {
+        match app-id="gamescope"
+        open-fullscreen true
+        open-focused true
+    }
+
+    layer-rule {
+        match namespace="^noctalia-wallpaper*"
+        place-within-backdrop true
+    }
+
+    // ====== Workspace "media" (TV secundaria / HDMI-A-1) ======
+
+    // Layout del workspace media (TV secundaria) — 2 floatings con margen y radius:
+    //   ┌─16─────────────────────────────────────16─┐
+    //   │    │   Dashboard 1888×320 (full)    │    │  y=16
+    //   │    ├──────────── gap 16 ────────────┤    │
+    //   │    │                                │    │
+    //   │    │     Steam BPM 1888×650         │    │  y=352
+    //   │    │                                │    │
+    //   └────┴────────────────────────────────┴────┘
+    // Margen exterior 16px, gap interno 16px, corner-radius 16.
+
+    window-rule {
+        match title="^media-dash$"
+        open-on-workspace "media"
+        open-on-output "HDMI-A-1"
+        open-floating true
+        default-floating-position x=16 y=16 relative-to="top-left"
+        default-column-width { fixed 1888; }
+        default-window-height { fixed 400; }
+        geometry-corner-radius 16
+        open-focused false
+    }
+
+    window-rule {
+        match app-id="steam" title=r#"(?i)big picture"#
+        open-on-workspace "media"
+        open-on-output "HDMI-A-1"
+        open-floating true
+        open-fullscreen false
+        default-floating-position x=16 y=432 relative-to="top-left"
+        default-column-width { fixed 1888; }
+        default-window-height { fixed 590; }
+        geometry-corner-radius 16
+    }

@@ -1,0 +1,5 @@
+    // Workspace dedicado para widgets + Apple Music + Steam Big Picture.
+    // Vive en la TV secundaria (HDMI-A-1). Se enfoca con Mod+M (ver keybinds.kdl).
+    workspace "media" {
+        open-on-output "HDMI-A-1"
+    }

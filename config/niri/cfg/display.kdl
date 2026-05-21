@@ -1,0 +1,24 @@
+// ────────────── Output Configuration ──────────────
+// You can run `niri msg outputs` to get the correct name for your displays.
+// You will have to remove "/-" and edit it before it takes effect.
+// https://github.com/YaLTeR/niri/wiki/Configuration:-Outputs
+
+// Layout: 3 outputs lado a lado. Los nombres (DP-1, DP-2, HDMI-A-1) son los del
+// hardware del autor; ajusta con `niri msg outputs` para tu setup.
+//   DP-1     : monitor 1080p (izquierda)
+//   DP-2     : monitor principal 1440p (centro, alta tasa de refresco)
+//   HDMI-A-1 : TV secundaria 1080p (derecha, salida HDMI)
+
+output "DP-1" { // monitor izquierda (1080p)
+    position x=0 y=0
+}
+
+output "DP-2" { // monitor principal (1440p)
+    mode "2560x1440@180.002"
+    position x=1920 y=0
+    // variable-refresh-rate  // desactivado: flicker en este panel con VRR
+}
+
+output "HDMI-A-1" { // TV secundaria por HDMI
+    position x=4480 y=0
+}

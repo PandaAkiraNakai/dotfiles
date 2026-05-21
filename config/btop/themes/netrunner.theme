@@ -1,0 +1,70 @@
+# Netrunner — cyberpunk theme for btop
+# Palette: bg #0a0e14, fg #e6f1ff, magenta #ff2cf1, cyan #00f0ff,
+#          yellow #f9f871, green #36f9a4, red #ff3864.
+
+theme[main_bg]="#0a0e14"
+theme[main_fg]="#e6f1ff"
+
+theme[title]="#00f0ff"
+theme[hi_fg]="#ff2cf1"
+
+theme[selected_bg]="#1f2740"
+theme[selected_fg]="#f9f871"
+
+theme[inactive_fg]="#3b4a6b"
+theme[graph_text]="#7a88a1"
+
+theme[meter_bg]="#13182a"
+theme[proc_misc]="#ff7ef7"
+
+theme[cpu_box]="#ff2cf1"
+theme[mem_box]="#00f0ff"
+theme[net_box]="#f9f871"
+theme[proc_box]="#36f9a4"
+
+theme[div_line]="#3b4a6b"
+
+# Temperature gradient: cyan → magenta → red
+theme[temp_start]="#00f0ff"
+theme[temp_mid]="#ff2cf1"
+theme[temp_end]="#ff3864"
+
+# CPU gradient: cyan → magenta → red
+theme[cpu_start]="#00f0ff"
+theme[cpu_mid]="#ff2cf1"
+theme[cpu_end]="#ff3864"
+
+# Free meter (más libre = más verde)
+theme[free_start]="#ff3864"
+theme[free_mid]="#f9f871"
+theme[free_end]="#36f9a4"
+
+# Cached: cyan → magenta
+theme[cached_start]="#00f0ff"
+theme[cached_mid]="#7df9ff"
+theme[cached_end]="#ff2cf1"
+
+# Available
+theme[available_start]="#ff3864"
+theme[available_mid]="#f9f871"
+theme[available_end]="#36f9a4"
+
+# Used: green → yellow → magenta → red
+theme[used_start]="#36f9a4"
+theme[used_mid]="#f9f871"
+theme[used_end]="#ff3864"
+
+# Download: cyan → yellow → magenta
+theme[download_start]="#00f0ff"
+theme[download_mid]="#f9f871"
+theme[download_end]="#ff2cf1"
+
+# Upload: magenta → yellow → cyan
+theme[upload_start]="#ff2cf1"
+theme[upload_mid]="#f9f871"
+theme[upload_end]="#00f0ff"
+
+# Process gradient
+theme[process_start]="#00f0ff"
+theme[process_mid]="#ff2cf1"
+theme[process_end]="#ff3864"

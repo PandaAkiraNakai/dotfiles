@@ -1,0 +1,174 @@
+# ─── starship :: NETRUNNER ─────────────────────────────────────
+# Prompt cyberpunk con chevrons, brackets angulares y colores neón.
+# Paleta: cyan #00f0ff, magenta #ff2cf1, amarillo #f9f871,
+#         verde #36f9a4, rojo #ff3864, base #7a88a1.
+
+add_newline = true
+command_timeout = 800
+scan_timeout = 30
+
+format = """
+[╭─](#3b4a6b)$os$username[@](#3b4a6b)$hostname$directory$git_branch$git_status$git_state$cmd_duration$jobs
+[╰─](#3b4a6b)$character"""
+
+right_format = """$nodejs$python$rust$golang$java$php$lua$package$time"""
+
+palette = "netrunner"
+
+[palettes.netrunner]
+cyan     = "#00f0ff"
+magenta  = "#ff2cf1"
+yellow   = "#f9f871"
+green    = "#36f9a4"
+red      = "#ff3864"
+blue     = "#6cb6ff"
+fg       = "#e6f1ff"
+muted    = "#7a88a1"
+bg_alt   = "#13182a"
+border   = "#3b4a6b"
+
+# ── prompt char ────────────────────────────────────────────────
+[character]
+success_symbol = "[](magenta) [❯](cyan)"
+error_symbol   = "[](magenta) [✗](red)"
+vimcmd_symbol  = "[](magenta) [◀](green)"
+
+# ── identidad ──────────────────────────────────────────────────
+[os]
+disabled = false
+format = "[](border)[ $symbol ](bg:bg_alt fg:cyan)[](bg_alt)"
+
+[os.symbols]
+Arch    = ""
+CachyOS = ""
+Linux   = ""
+Macos   = ""
+Ubuntu  = ""
+Debian  = ""
+Windows = ""
+
+[username]
+show_always = true
+style_user  = "bold magenta"
+style_root  = "bold red"
+format      = "[ $user]($style)"
+
+[hostname]
+ssh_only = false
+format   = "[$hostname](bold cyan)[ ]() "
+trim_at  = ".local"
+
+# ── path ───────────────────────────────────────────────────────
+[directory]
+style          = "bold yellow"
+read_only      = "  "
+read_only_style = "red"
+truncation_length = 4
+truncation_symbol = "…/"
+format = "[](border)[  $path ]($style bg:bg_alt)[$read_only]($read_only_style bg:bg_alt)[](bg_alt) "
+
+[directory.substitutions]
+"Documentos"  = " DOCS"
+"Descargas"   = " DL"
+"Imágenes"    = " IMG"
+"Música"      = "󰝚 MUS"
+"Vídeos"      = " VID"
+"Escritorio"  = " DESK"
+
+# ── git ────────────────────────────────────────────────────────
+[git_branch]
+symbol = " "
+style  = "bold green"
+format = "[](border)[ $symbol$branch ](bg:bg_alt fg:green)[](bg_alt)"
+
+[git_status]
+style    = "bold red"
+format   = "[$all_status$ahead_behind ]($style)"
+conflicted = "= "
+ahead      = "⇡${count} "
+behind     = "⇣${count} "
+diverged   = "⇕⇡${ahead_count}⇣${behind_count} "
+up_to_date = ""
+untracked  = "?${count} "
+stashed    = "≡ "
+modified   = "!${count} "
+staged     = "+${count} "
+renamed    = "» "
+deleted    = "✘${count} "
+
+[git_state]
+format    = "[\\($state( $progress_current/$progress_total)\\)]($style) "
+style     = "bold magenta"
+
+# ── duración / jobs ────────────────────────────────────────────
+[cmd_duration]
+min_time          = 2000
+format            = "[](border)[ 󱎫 $duration ](bg:bg_alt fg:yellow)[](bg_alt)"
+show_milliseconds = false
+
+[jobs]
+symbol         = " "
+style          = "bold blue"
+number_threshold = 1
+format         = "[$symbol$number]($style) "
+
+# ── lenguajes (right side) ─────────────────────────────────────
+[nodejs]
+symbol = " "
+style  = "bold green"
+format = "[ $symbol($version) ]($style)"
+
+[python]
+symbol = " "
+style  = "bold yellow"
+format = "[ ${symbol}${pyenv_prefix}(${version})( \\($virtualenv\\)) ]($style)"
+
+[rust]
+symbol = " "
+style  = "bold red"
+format = "[ $symbol($version) ]($style)"
+
+[golang]
+symbol = " "
+style  = "bold cyan"
+format = "[ $symbol($version) ]($style)"
+
+[java]
+symbol = " "
+style  = "bold red"
+format = "[ ${symbol}(${version}) ]($style)"
+
+[php]
+symbol = " "
+style  = "bold magenta"
+format = "[ $symbol($version) ]($style)"
+
+[lua]
+symbol = " "
+style  = "bold blue"
+format = "[ $symbol($version) ]($style)"
+
+[package]
+symbol   = "󰏗 "
+style    = "bold yellow"
+format   = "[ $symbol$version ]($style)"
+disabled = false
+
+[time]
+disabled = false
+time_format = "%H:%M"
+style       = "bold muted"
+format      = "[ 󰥔 $time ]($style)"
+
+# ── desactivados por ruido ─────────────────────────────────────
+[battery]
+disabled = true
+
+[aws]
+disabled = true
+
+[gcloud]
+disabled = true
+
+[kubernetes]
+disabled = true

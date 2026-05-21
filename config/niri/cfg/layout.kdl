@@ -1,0 +1,41 @@
+    layout {
+        gaps 16
+        center-focused-column "never"
+
+        background-color "transparent" // needed for noctalia-shell to set wallpaper
+
+        // ── NETRUNNER ──────────────────────────────────────────
+        focus-ring {
+            width 3
+            active-gradient from="#ff2cf1" to="#00f0ff" angle=135 relative-to="workspace-view"
+            inactive-color "#3b4a6b"
+        }
+
+        border {
+            off
+            width 2
+            active-gradient from="#ff2cf1" to="#00f0ff" angle=135
+            inactive-color "#1f2740"
+        }
+
+        shadow {
+            on
+            softness 24
+            spread 3
+            offset x=0 y=4
+            color "#ff2cf155"
+        }
+
+        insert-hint {
+            color "#00f0ffaa"
+        }
+        // ───────────────────────────────────────────────────────
+
+        preset-column-widths {
+            proportion 0.33333
+            proportion 0.5
+            proportion 0.66667
+        }
+
+        struts {}
+    }
