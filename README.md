@@ -195,3 +195,7 @@ tus colores es mejor.
 ```
 //: END OF FILE
 ```
+
+<!-- profile-excerpt -->
+Configuración completa del deck en estética **cyberpunk-netrunner** sobre **CachyOS + niri (Wayland scrollable WM)**: `noctalia` (Quickshell), `alacritty`, `starship`, `fish`, `micro`, `btop`, `fastfetch`. Paleta cyan/magenta/amber sobre negro profundo, colorscheme custom propagada a todos los rigs. `// install · plug-in · burn`
+<!-- /profile-excerpt -->
